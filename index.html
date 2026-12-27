@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>researchsite — Undergraduate Research Development &amp; Protocol Lab</title>
-  <meta name="description" content="researchsite is an independent educational initiative helping undergraduate and healthcare students turn clinical curiosity into structured research proposals in 7 days." />
+  <title>researchsite — Upcoming Research Opportunities &amp; Mentorship</title>
+  <meta name="description" content="researchsite helps medical and healthcare students discover upcoming research grants, fellowships, and build structured research protocols." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%231E4439'/%3E%3Ccircle cx='16' cy='16' r='6.5' fill='none' stroke='%23FAF8F4' stroke-width='2.2'/%3E%3Cpath d='M21 21l6 6' stroke='%23FAF8F4' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='25.5' cy='10.5' r='3' fill='%23D95D39'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,8 +14,8 @@
 <body>
   <!-- Top Announcement Bar -->
   <div class="announcement-bar">
-    <span>PROTO-LAB 2027 Cohort • 7-Day Live Online Research Sprint</span>
-    <a href="#tracks" class="announcement-link">View Tracks &rarr;</a>
+    <span>PROTO-LAB 2027 Cohort • Ethical Research Mentorship &amp; Fellowship Prep</span>
+    <a href="#tracks" class="announcement-link">Enroll Now &rarr;</a>
   </div>
 
   <!-- Navigation -->
@@ -34,15 +34,15 @@
       </a>
 
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#curriculum">Curriculum</a>
-        <a href="#pods">Research Pods</a>
-        <a href="#mentor">Mentor</a>
+        <a href="#opportunities">Opportunities</a>
+        <a href="#mentors">Expert Mentors</a>
         <a href="#tracks">Tracks</a>
+        <a href="#conferences">Conferences</a>
         <a href="#faq">FAQ</a>
       </nav>
 
       <div class="header-actions">
-        <button class="btn btn-primary btn-sm" data-open-register="Core Track">Join Cohort</button>
+        <button class="btn btn-primary btn-sm" data-open-register="Intermediate | Build & Publish">Join Cohort</button>
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
           <span></span><span></span>
         </button>
@@ -51,251 +51,131 @@
 
     <!-- Mobile Nav Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#curriculum">Curriculum</a>
-      <a href="#pods">Research Pods</a>
-      <a href="#mentor">Mentor</a>
+      <a href="#opportunities">Opportunities</a>
+      <a href="#mentors">Expert Mentors</a>
       <a href="#tracks">Tracks</a>
+      <a href="#conferences">Conferences</a>
       <a href="#faq">FAQ</a>
-      <button class="btn btn-primary" data-open-register="Core Track">Join Cohort</button>
+      <button class="btn btn-primary" data-open-register="Intermediate | Build & Publish">Join Cohort</button>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="dot"></span>
-            Independent Research Education Initiative
-          </div>
-          <h1>
-            Go from a <em>clinical question</em> to a structured research protocol in 7 days.
-          </h1>
-          <p class="hero-lead">
-            <strong>researchsite</strong> equips undergraduate and healthcare students across institutions to master scientific methodology, literature matrices, and protocol writing—without needing prior lab connections.
-          </p>
-
-          <div class="hero-cta-group">
-            <button class="btn btn-primary btn-lg" data-open-register="Core Track">
-              Reserve Your Seat
-            </button>
-            <a href="#curriculum" class="btn btn-outline btn-lg">
-              View 7-Day Curriculum
-            </a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric">
-              <span class="metric-val">7 Days</span>
-              <span class="metric-label">Live Guided Sprint</span>
-            </div>
-            <div class="metric">
-              <span class="metric-val">3–5</span>
-              <span class="metric-label">Peers per Research Pod</span>
-            </div>
-            <div class="metric">
-              <span class="metric-val">3 Months</span>
-              <span class="metric-label">Recording Access</span>
-            </div>
-          </div>
+    <!-- Centered Hero -->
+    <section class="hero hero-centered">
+      <div class="container hero-centered-inner">
+        <div class="eyebrow">
+          <span class="dot"></span>
+          Independent Medical Research Mentorship
         </div>
+        <h1>
+          Learn how to design, write, and apply for <em>funded research</em> from scratch.
+        </h1>
+        <p class="hero-lead hero-lead-centered">
+          <strong>researchsite</strong> helps medical and healthcare students build proposal-ready protocols for national fellowships, grants, and indexed publications—with guided mentorship.
+        </p>
 
-        <!-- Editorial Interactive Preview Card -->
-        <aside class="hero-card" aria-label="Sample Protocol Blueprint">
-          <div class="card-header-bar">
-            <span class="mono-tag">PROTO-LAB // SAMPLE BLUEPRINT</span>
-            <span class="status-pill">Live Review Ready</span>
+        <div class="hero-cohort-card" role="region" aria-label="Next cohort application">
+          <div class="hero-cohort-meta">
+            <span class="cohort-live-pill"><span class="pulse-dot"></span> PROTO-LAB 2027 &middot; Applications Open</span>
+            <span class="cohort-format-note">7-Day Live Cohort &middot; Google Meet</span>
           </div>
-          <div class="blueprint-body">
-            <div class="blueprint-row">
-              <span class="bp-label">Framework</span>
-              <span class="bp-val">PICO + FINER Verified</span>
-            </div>
-            <div class="blueprint-row">
-              <span class="bp-label">Search Strategy</span>
-              <span class="bp-val mono">("Telemedicine"[MeSH]) AND ("Rural Health")</span>
-            </div>
-            <div class="blueprint-quote">
-              <p>“Among undergraduate medical students, does structured 7-day peer-reviewed protocol training improve research readiness compared to self-study?”</p>
-            </div>
-            <div class="blueprint-footer">
-              <div class="pod-avatars" aria-hidden="true">
-                <span>AK</span><span>PS</span><span>MR</span><span>+2</span>
-              </div>
-              <span class="pod-caption">Assigned to Cross-College Pod #14</span>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
 
-    <!-- Program Mentor -->
-    <section class="mentor section-pad" id="mentor">
-      <div class="container">
-        <div class="mentor-card">
-          <div class="mentor-avatar" aria-hidden="true">RJ</div>
-          <div class="mentor-info">
-            <span class="mono-tag">PROGRAM MENTOR &amp; COHORT LEAD</span>
-            <h2>Dr. Ramkrushna Jadhav</h2>
-            <p class="mentor-role">Lead Mentor &amp; Program Manager · researchsite</p>
-            <p class="mentor-bio">
-              Guides undergraduate and healthcare students through structured research question formulation, PubMed literature synthesis, protocol drafting, and Research Pod coordination—ensuring every participant moves from an initial clinical curiosity to a review-ready proposal.
-            </p>
-            <div class="mentor-highlights">
-              <span class="meta-pill">PICO &amp; Study Design</span>
-              <span class="meta-pill">Literature Matrix Review</span>
-              <span class="meta-pill">Research Pod Operations</span>
-            </div>
-            <div class="mentor-contact">
-              <a href="https://www.linkedin.com/in/dr-ramkrushna" target="_blank" rel="noopener noreferrer">LinkedIn Profile &rarr;</a>
-              <span>&middot;</span>
-              <a href="mailto:krushna.0208@gmail.com">krushna.0208@gmail.com</a>
-              <span>&middot;</span>
-              <a href="https://wa.me/918767160795" target="_blank" rel="noopener noreferrer">WhatsApp: +91 87671 60795</a>
-            </div>
+          <div class="hero-track-picker" role="group" aria-label="Choose cohort track">
+            <button type="button" class="hero-track-pill" data-hero-track="Beginner | Explore & Discover">
+              <span>Beginner</span>
+              <strong>Free</strong>
+            </button>
+            <button type="button" class="hero-track-pill active" data-hero-track="Intermediate | Build & Publish">
+              <span>Intermediate</span>
+              <strong>₹199</strong>
+            </button>
+            <button type="button" class="hero-track-pill" data-hero-track="Advanced | Lead & Innovate">
+              <span>Advanced</span>
+              <strong>₹499</strong>
+            </button>
           </div>
+
+          <button type="button" class="btn btn-primary btn-lg hero-apply-btn" id="heroApplyBtn" data-open-register="Intermediate | Build & Publish">
+            <span>Apply for Next Cohort</span>
+            <span class="apply-price-tag" id="heroApplyPrice">₹199</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+
+          <p class="hero-cohort-foot">Instant Research Pod preview &middot; 3-month recording access &middot; Track selection is final</p>
         </div>
       </div>
     </section>
 
-    <!-- How It Works / Pillars -->
-    <section class="pillars section-pad">
+    <!-- Upcoming Research Opportunities Slideshow (Right at the start) -->
+    <section class="opportunities section-pad" id="opportunities">
       <div class="container">
-        <div class="section-head">
-          <span class="mono-tag">01 / METHODOLOGY</span>
-          <h2>Built for hands-on groundwork, not passive lectures.</h2>
-          <p>Every evening session pairs a concise methodological breakdown with a concrete writing deliverable you complete with your pod.</p>
-        </div>
-
-        <div class="pillars-grid">
-          <article class="pillar-card">
-            <span class="pillar-num">01</span>
-            <h3>Question Architecture</h3>
-            <p>Transform broad clinical curiosities into sharp, testable research questions using PICO/PECO and FINER feasibility checks.</p>
-          </article>
-          <article class="pillar-card">
-            <span class="pillar-num">02</span>
-            <h3>Literature Investigation</h3>
-            <p>Navigate PubMed and Google Scholar with Boolean logic, MeSH terms, and structured evidence matrices—plus responsible AI workflows.</p>
-          </article>
-          <article class="pillar-card">
-            <span class="pillar-num">03</span>
-            <h3>Protocol Drafting</h3>
-            <p>Write complete rationale, study design, variable definitions, sampling plans, ethics sections, and clean citations.</p>
-          </article>
-          <article class="pillar-card">
-            <span class="pillar-num">04</span>
-            <h3>Editorial Peer Review</h3>
-            <p>Participate in structured scientific editorial reviews and mock protocol defenses to spot bias and strengthen your draft.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interactive 7-Day Curriculum -->
-    <section class="curriculum section-pad" id="curriculum">
-      <div class="container">
-        <div class="section-head">
-          <span class="mono-tag">02 / 7-DAY SPRINT</span>
-          <h2>The PROTO-LAB 2027 Schedule</h2>
-          <p>Select any day below to inspect the live session focus, hands-on deliverable, and track coverage.</p>
-        </div>
-
-        <div class="curriculum-layout">
-          <div class="day-tabs" role="tablist" aria-label="7-Day Sprint Schedule">
-            <button class="day-tab active" role="tab" aria-selected="true" data-day="1">
-              <span class="day-code">DAY 01</span>
-              <span class="day-title">Curiosity to Question</span>
-            </button>
-            <button class="day-tab" role="tab" aria-selected="false" data-day="2">
-              <span class="day-code">DAY 02</span>
-              <span class="day-title">PubMed &amp; MeSH Search</span>
-            </button>
-            <button class="day-tab" role="tab" aria-selected="false" data-day="3">
-              <span class="day-code">DAY 03</span>
-              <span class="day-title">Evidence Matrix &amp; Gaps</span>
-            </button>
-            <button class="day-tab" role="tab" aria-selected="false" data-day="4">
-              <span class="day-code">DAY 04</span>
-              <span class="day-title">Study Design &amp; Variables</span>
-            </button>
-            <button class="day-tab" role="tab" aria-selected="false" data-day="5">
-              <span class="day-code">DAY 05</span>
-              <span class="day-title">Sampling, Bias &amp; Ethics</span>
-            </button>
-            <button class="day-tab" role="tab" aria-selected="false" data-day="6">
-              <span class="day-code">DAY 06</span>
-              <span class="day-title">Protocol Assembly</span>
-            </button>
-            <button class="day-tab" role="tab" aria-selected="false" data-day="7">
-              <span class="day-code">DAY 07</span>
-              <span class="day-title">Peer Review &amp; Defense</span>
-            </button>
+        <div class="opp-header">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="mono-tag">UPCOMING RESEARCH OPPORTUNITIES · INDIA</span>
+            <h2>Your Upcoming Research Opportunities With Researchsite</h2>
+            <p>Explore 13 national fellowships, undergraduate grants, and summer research programmes from India’s premier institutions.</p>
           </div>
 
-          <div class="day-detail-panel" id="dayDetailPanel" role="tabpanel">
+          <div class="slideshow-controls">
+            <span class="slide-counter" id="slideCounter">01 / 13</span>
+            <button type="button" class="slide-nav-btn" id="prevSlideBtn" aria-label="Previous opportunity">&larr;</button>
+            <button type="button" class="slide-nav-btn" id="nextSlideBtn" aria-label="Next opportunity">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="slideshow-viewport" id="slideshowViewport">
+          <div class="slideshow-progress" aria-hidden="true">
+            <div class="slideshow-progress-bar" id="slideshowProgressBar"></div>
+          </div>
+          <div class="slideshow-track" id="slideshowTrack">
             <!-- Populated by app.js -->
           </div>
         </div>
+
+        <div class="slide-dots" id="slideDots" aria-label="Opportunity quick selector">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="opp-callout">
+          <div class="opp-callout-copy">
+            <span class="mono-tag">NEXT STEP · GUIDED MATCHING</span>
+            <h3>Know Your Personalised Research Opportunity</h3>
+            <p>Not sure which fellowship, grant, or summer programme fits your current year and clinical interest? Join a cohort to shortlist the right opportunity and build your proposal around it.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-lg" data-open-register="Intermediate | Build & Publish">Get Matched in Cohort</button>
+        </div>
       </div>
     </section>
 
-    <!-- Research Pods Section -->
-    <section class="pods section-pad" id="pods">
-      <div class="container pods-grid">
-        <div class="pods-visual">
-          <div class="pod-diagram">
-            <div class="pod-node central">
-              <span class="mono-tag">POD #08</span>
-              <strong>Cross-College Peer Circle</strong>
-              <span>4 Members · Same Track</span>
-            </div>
-            <div class="pod-members-list">
-              <div class="pod-member">
-                <span class="avatar">A</span>
-                <div>
-                  <strong>Member 1 · 2nd Year MBBS</strong>
-                  <small>Topic: Community Screening</small>
-                </div>
-              </div>
-              <div class="pod-member">
-                <span class="avatar">R</span>
-                <div>
-                  <strong>Member 2 · 3rd Year BDS</strong>
-                  <small>Topic: Oral Microbiome</small>
-                </div>
-              </div>
-              <div class="pod-member">
-                <span class="avatar">S</span>
-                <div>
-                  <strong>Member 3 · B.Pharm</strong>
-                  <small>Topic: Pharmacovigilance</small>
-                </div>
-              </div>
-              <div class="pod-member">
-                <span class="avatar">K</span>
-                <div>
-                  <strong>Member 4 · BPT</strong>
-                  <small>Topic: Rehab Adherence</small>
-                </div>
-              </div>
-            </div>
+    <!-- Expert Mentors 10-Page Vibrant Slideshow -->
+    <section class="mentors-section section-pad" id="mentors">
+      <div class="container">
+        <div class="opp-header">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="mono-tag">01 / CLINICAL RESEARCH FACULTY</span>
+            <h2>Know Our Expert Mentors In the field of clinical research</h2>
+            <p>Swipe or browse through our 10-page mentor showcase covering clinical study design, fellowships, biostatistics, and scientific publishing.</p>
+          </div>
+
+          <div class="slideshow-controls">
+            <span class="slide-counter" id="mentorCounter">01 / 10</span>
+            <button type="button" class="slide-nav-btn" id="prevMentorBtn" aria-label="Previous mentor">&larr;</button>
+            <button type="button" class="slide-nav-btn" id="nextMentorBtn" aria-label="Next mentor">&rarr;</button>
           </div>
         </div>
 
-        <div class="pods-copy">
-          <span class="mono-tag">03 / COLLABORATIVE LEARNING</span>
-          <h2>Learn together in small Research Pods, own your own protocol.</h2>
-          <p>
-            Research feels isolating when your campus lacks an active mentorship culture. On <strong>researchsite</strong>, every participant is placed into a 3–5 member <strong>Research Pod</strong> matched by academic stage and track.
-          </p>
-          <ul class="check-list">
-            <li>Cross-institution peer brainstorming and accountability</li>
-            <li>Structured editorial feedback on each other’s drafts</li>
-            <li>100% individual ownership of your research proposal</li>
-            <li>Live Google Meet sessions (English + Hindi conversational mix)</li>
-          </ul>
+        <div class="mentor-slideshow-viewport" id="mentorViewport">
+          <div class="slideshow-progress" aria-hidden="true">
+            <div class="slideshow-progress-bar" id="mentorProgressBar"></div>
+          </div>
+          <div class="slideshow-track" id="mentorTrack">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="slide-dots" id="mentorDots" aria-label="Mentor quick selector">
+          <!-- Populated by app.js -->
         </div>
       </div>
     </section>
@@ -304,19 +184,39 @@
     <section class="tracks section-pad" id="tracks">
       <div class="container">
         <div class="section-head center">
-          <span class="mono-tag">04 / REGISTRATION TRACKS</span>
+          <span class="mono-tag">02 / REGISTRATION TRACKS</span>
           <h2>Accessible, transparent cohort pricing.</h2>
           <p>Choose the track that matches your current research goals. Please note: tracks cannot be changed or upgraded after registration.</p>
         </div>
 
         <div class="tracks-grid">
-          <!-- Core Track -->
+          <!-- Beginner | Explore & Discover -->
           <article class="track-card">
             <div class="track-top">
-              <span class="track-badge">Foundational</span>
-              <h3>Core Track</h3>
+              <span class="track-badge">Program 01 · Open Access</span>
+              <h3>Beginner | Explore &amp; Discover</h3>
               <div class="price">
-                <span class="currency">₹</span>249 <span class="period">/ 7-day sprint</span>
+                Free <span class="period">/ open access</span>
+              </div>
+              <p class="track-desc">Ideal for exploring upcoming national fellowships, eligibility rules, and starting your first research question.</p>
+            </div>
+            <ul class="track-features">
+              <li>Full 13-opportunity tracker &amp; eligibility guide</li>
+              <li>Introductory orientation session</li>
+              <li>PICO / PECO &amp; FINER starter checklist</li>
+              <li>PubMed basic search quick-start sheet</li>
+              <li>WhatsApp community updates</li>
+            </ul>
+            <button class="btn btn-outline btn-full" data-open-register="Beginner | Explore & Discover">Join Beginner (Free)</button>
+          </article>
+
+          <!-- Intermediate | Build & Publish -->
+          <article class="track-card">
+            <div class="track-top">
+              <span class="track-badge">Program 02 · Foundational</span>
+              <h3>Intermediate | Build &amp; Publish</h3>
+              <div class="price">
+                <span class="currency">₹</span>199 <span class="period">/ 7-day sprint</span>
               </div>
               <p class="track-desc">Ideal for first-time student researchers building their first structured question and baseline proposal.</p>
             </div>
@@ -330,30 +230,231 @@
               <li>Proposal Writing Skill Certification</li>
               <li>3-month access to session recordings</li>
             </ul>
-            <button class="btn btn-outline btn-full" data-open-register="Core Track">Select Core Track</button>
+            <button class="btn btn-outline btn-full" data-open-register="Intermediate | Build & Publish">Select Intermediate</button>
           </article>
 
-          <!-- Studio / Advanced Track -->
+          <!-- Advanced | Lead & Innovate -->
           <article class="track-card featured">
             <div class="track-top">
-              <span class="track-badge accent">Recommended · Full Studio</span>
-              <h3>Studio Track</h3>
+              <span class="track-badge accent">Program 03 · Recommended</span>
+              <h3>Advanced | Lead &amp; Innovate</h3>
               <div class="price">
-                <span class="currency">₹</span>399 <span class="period">/ 7-day sprint</span>
+                <span class="currency">₹</span>499 <span class="period">/ 7-day sprint</span>
               </div>
-              <p class="track-desc">For students ready to build a complete, ethics-ready protocol with sampling, statistics, and editorial review.</p>
+              <p class="track-desc">For applicants ready to build an ethics-ready protocol, shortlist fellowships, and complete editorial review.</p>
             </div>
             <ul class="track-features">
-              <li><strong>Everything in Core Track</strong>, plus:</li>
+              <li><strong>Everything in Intermediate</strong>, plus:</li>
               <li>Detailed study methodology &amp; operational definitions</li>
               <li>Sampling strategy &amp; sample size calculation lab</li>
               <li>Data collection tool &amp; preliminary stats plan</li>
               <li>Bias, confounding &amp; ethics committee prep</li>
+              <li>Fellowship &amp; grant application shortlisting</li>
               <li>Mock research defense &amp; editorial critique</li>
               <li><strong>Scientific Editorial Review Skill Certification</strong></li>
             </ul>
-            <button class="btn btn-primary btn-full" data-open-register="Studio Track">Select Studio Track</button>
+            <button class="btn btn-primary btn-full" data-open-register="Advanced | Lead & Innovate">Select Advanced</button>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- National Conferences Slideshow (Above International Conferences) -->
+    <section class="conferences section-pad" id="conferences">
+      <div class="container">
+        <div class="opp-header">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="mono-tag">03 / NATIONAL CONFERENCES (INDIA) · 2027</span>
+            <h2>National Conferences (India) · 2027</h2>
+            <p>Explore major 2027 Indian medical and multidisciplinary conferences with organizer emblems, dates, and key milestones.</p>
+          </div>
+
+          <div class="slideshow-controls">
+            <span class="slide-counter" id="confCounter">01 / 07</span>
+            <button type="button" class="slide-nav-btn" id="prevConfBtn" aria-label="Previous conference">&larr;</button>
+            <button type="button" class="slide-nav-btn" id="nextConfBtn" aria-label="Next conference">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="conf-slideshow-viewport" id="confViewport">
+          <div class="slideshow-progress" aria-hidden="true">
+            <div class="slideshow-progress-bar conf-progress-bar" id="confProgressBar"></div>
+          </div>
+          <div class="slideshow-track" id="confTrack">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="slide-dots" id="confDots" aria-label="Conference quick selector">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- International Conferences (Global) Animated Logo & Slideshow -->
+    <section class="global-conferences section-pad" id="global-conferences">
+      <div class="container">
+        <div class="opp-header">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="mono-tag">04 / INTERNATIONAL CONFERENCES (GLOBAL) · 2027</span>
+            <h2>Enroll for International Conferences (Global) With Us</h2>
+            <p>Explore 2027 flagship global congresses across Dubai, San Francisco, Paris, Vienna, Copenhagen, London, and Orlando—and prepare your abstract or attendance with our mentorship team.</p>
+          </div>
+
+          <div class="slideshow-controls">
+            <span class="slide-counter" id="globalConfCounter">01 / 07</span>
+            <button type="button" class="slide-nav-btn" id="prevGlobalBtn" aria-label="Previous global conference">&larr;</button>
+            <button type="button" class="slide-nav-btn" id="nextGlobalBtn" aria-label="Next global conference">&rarr;</button>
+          </div>
+        </div>
+
+        <!-- Animated Conference Logo Ribbon -->
+        <div class="logo-marquee-wrap" aria-label="International conference logo slideshow">
+          <div class="logo-marquee-track" id="globalLogoTrack">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="global-slideshow-viewport" id="globalConfViewport">
+          <div class="slideshow-progress" aria-hidden="true">
+            <div class="slideshow-progress-bar global-progress-bar" id="globalConfProgressBar"></div>
+          </div>
+          <div class="slideshow-track" id="globalConfTrack">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="slide-dots" id="globalConfDots" aria-label="International conference quick selector">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="global-enroll-bar">
+          <div>
+            <span class="mono-tag">GLOBAL CONGRESS PREP</span>
+            <h3>Ready to represent your research With us..</h3>
+            <p>Join our cohort for abstract structuring, travel/fellowship shortlisting, and mock presentation defense.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-lg" data-open-register="Advanced | Lead & Innovate">Enroll With Us</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Launches Waitlist Banner (Above FAQ) -->
+    <section class="launches section-pad" id="launches">
+      <div class="container">
+        <div class="launches-card">
+          <div class="launches-copy">
+            <span class="mono-tag">EARLY ACCESS &middot; COHORT ALERTS</span>
+            <h2>Stay Updated With Our Upcoming Launches</h2>
+            <p>Get notified first about new research sprints, ICMR STS / fellowship application windows, and upcoming mentor masterclasses.</p>
+          </div>
+
+          <form class="launches-form" id="launchAlertForm">
+            <div class="launches-input-row">
+              <input type="email" id="launchEmail" required placeholder="Enter your email address" aria-label="Email address for upcoming launches" />
+              <button type="submit" class="btn btn-primary">Notify Me</button>
+            </div>
+            <p class="launches-status" id="launchStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Community Cards (Above FAQ) -->
+    <section class="social-section" id="social">
+      <div class="container">
+        <div class="social-grid">
+          <!-- Instagram Card -->
+          <a
+            class="social-card instagram-card"
+            href="https://www.instagram.com/researchsite.in?utm_source=qr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Follow @researchsite.in on Instagram"
+          >
+            <div class="social-card-top">
+              <span class="social-icon-badge" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="social-handle-pill">@researchsite.in</span>
+            </div>
+
+            <div class="social-copy">
+              <h3>Join Our Community on Instagram</h3>
+              <p>Daily research tips, ICMR STS deadlines, conference updates, and behind-the-scenes cohort stories.</p>
+              <div class="social-tags" aria-hidden="true">
+                <span>Fellowship Alerts</span>
+                <span>Protocol Tips</span>
+                <span>Cohort Stories</span>
+              </div>
+            </div>
+
+            <span class="social-cta">Follow on Instagram <span class="cta-arrow" aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <!-- LinkedIn Card -->
+          <a
+            class="social-card linkedin-card"
+            href="https://www.linkedin.com/company/researchsite/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Connect with researchsite on LinkedIn"
+          >
+            <div class="social-card-top">
+              <span class="social-icon-badge" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.07 12.11 17.07 13.6V19.5H20.44V13.02Z"/>
+                </svg>
+              </span>
+              <span class="social-handle-pill">company/researchsite</span>
+            </div>
+
+            <div class="social-copy">
+              <h3>Connect With Us on LinkedIn</h3>
+              <p>Academic announcements, mentor spotlights, national &amp; global congress updates, and research collaborations.</p>
+              <div class="social-tags" aria-hidden="true">
+                <span>Mentor Network</span>
+                <span>Congress Updates</span>
+                <span>Opportunities</span>
+              </div>
+            </div>
+
+            <span class="social-cta">Follow on LinkedIn <span class="cta-arrow" aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <!-- WhatsApp Channel Card -->
+          <a
+            class="social-card whatsapp-card"
+            href="https://whatsapp.com/channel/0029VbEbTwYEquiWxz6Hh70R"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Follow the ResearchSite channel on WhatsApp"
+          >
+            <div class="social-card-top">
+              <span class="social-icon-badge" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.92 11.92 0 0 0 5.8 1.48h.01c6.58 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.62-.24-.37a9.85 9.85 0 0 1-1.51-5.24c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.81 9.81 0 0 1 2.89 6.98c0 5.45-4.43 9.84-9.87 9.84Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                </svg>
+              </span>
+              <span class="social-handle-pill">WhatsApp Channel</span>
+            </div>
+
+            <div class="social-copy">
+              <h3>Follow ResearchSite on WhatsApp</h3>
+              <p>Instant grant alerts, ICMR STS reminders, live session links, and direct cohort announcements on your phone.</p>
+              <div class="social-tags" aria-hidden="true">
+                <span>Instant Alerts</span>
+                <span>Meet Links</span>
+                <span>Deadline Reminders</span>
+              </div>
+            </div>
+
+            <span class="social-cta">Join Channel <span class="cta-arrow" aria-hidden="true">&rarr;</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -406,6 +507,116 @@
               <p>All registered participants receive access to session recordings for 3 months after the sprint concludes, along with WhatsApp community updates and downloadable templates.</p>
             </div>
           </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Do I need prior research experience to join?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>No prior experience is required. Both the Beginner (Free) and Intermediate tracks start from first principles—covering how to pick a feasible topic, frame a PICO/PECO question, and run structured PubMed searches from scratch.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              How do I confirm my seat after submitting the registration form?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>For the Beginner (Free) track, simply send your confirmation message on WhatsApp. For Intermediate (₹199) and Advanced (₹499), complete payment via UPI to 8767160795 (GPay / PhonePe / Paytm) and share the screenshot on WhatsApp (+91 87671 60795) to lock in your Research Pod seat.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What are Research Pods and how are groups formed?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Research Pods are small 3–5 member peer groups formed based on your academic stage and primary research interest (e.g., Public Health, Pharmacology, Clinical Trials) so you can collaborate, review drafts, and stay accountable through the 7-day sprint.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Will I receive a certificate after completing the cohort?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. Intermediate participants receive a Certificate of Participation and Proposal Writing Skill Certification. Advanced participants additionally earn the Scientific Editorial Review Skill Certification upon completing the mock defense and critique.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Does researchsite help with ICMR STS, fellowships, and 2027 conferences?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. We help you shortlist opportunities that match your current academic year—including ICMR STS, IISc, CCMB, RGUHS, and major 2027 national and international congresses—and guide you on structuring proposals and abstracts around their timelines. Official selection and submission fees are handled by the respective organizers.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Which track should I choose: Beginner, Intermediate, or Advanced?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Pick <strong>Beginner (Free)</strong> if you are just exploring upcoming grants and orientation basics. Pick <strong>Intermediate (₹199)</strong> to attend the 7-day live sprint and draft your first baseline proposal inside a Research Pod. Pick <strong>Advanced (₹499)</strong> if you want sample-size labs, ethics committee prep, fellowship shortlisting, and mock editorial defense.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What is the refund or cancellation policy?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Because cohort seats and Research Pods are finalized immediately upon confirmation, registrations are non-refundable and non-transferable once confirmed. If you need help before paying, reach out to our Support Desk at admin@researchsite.in or on WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              How much time do I need to commit each day during the 7-day sprint?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Plan for about 60–90 minutes per day—including the live evening Google Meet session and short hands-on template exercises designed to fit around college lectures, postings, and exams.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What tools or software do I need to attend?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Just a laptop or smartphone with Google Meet, a browser for PubMed and Google Scholar, and WhatsApp for cohort updates. For Advanced track statistics labs, we use free, beginner-friendly tools like Jamovi alongside provided sheets—no paid software required.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can I join with classmates or work on a team topic?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. Each participant registers individually, and you can mention a preferred Research Interest (or message us on WhatsApp after confirming) so we can try to keep collaborating peers in the same 3–5 member Research Pod when seats allow.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What is your policy on plagiarism and ethical research writing?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>We strictly emphasize original, plagiarism-free protocol drafting, proper citation practices, and transparent methodology. We do not sell pre-written papers, ghostwrite manuscripts, or support predatory journal submissions.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -433,16 +644,16 @@
 
       <div class="footer-col">
         <h4>Program</h4>
-        <a href="#curriculum">7-Day Schedule</a>
-        <a href="#pods">Research Pods</a>
-        <a href="#mentor">Program Mentor</a>
+        <a href="#opportunities">Research Opportunities</a>
+        <a href="#mentors">Expert Mentors</a>
         <a href="#tracks">Tracks &amp; Pricing</a>
+        <a href="#faq">FAQ</a>
       </div>
 
       <div class="footer-col">
         <h4>Support Desk</h4>
         <p>Mon–Sat · 10:00 AM – 6:00 PM IST</p>
-        <a href="mailto:krushna.0208@gmail.com">krushna.0208@gmail.com</a>
+        <a href="mailto:admin@researchsite.in">admin@researchsite.in</a>
         <a href="https://wa.me/918767160795" target="_blank" rel="noopener noreferrer">WhatsApp: +91 87671 60795</a>
         <p class="footer-loc">Mumbai, Maharashtra, India</p>
       </div>
@@ -464,10 +675,11 @@
 
         <form id="registrationForm">
           <div class="form-group">
-            <label for="regTrack">Selected Track</label>
+            <label for="regTrack">Selected Applicant Program</label>
             <select id="regTrack" required>
-              <option value="Core Track">Core Track — ₹249 INR</option>
-              <option value="Studio Track">Studio Track — ₹399 INR</option>
+              <option value="Beginner | Explore & Discover">1. Beginner | Explore &amp; Discover — Free (₹0)</option>
+              <option value="Intermediate | Build & Publish">2. Intermediate | Build &amp; Publish — ₹199 INR</option>
+              <option value="Advanced | Lead & Innovate">3. Advanced | Lead &amp; Innovate — ₹499 INR</option>
             </select>
           </div>
           <div class="form-row">
