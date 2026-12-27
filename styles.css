@@ -108,13 +108,20 @@ body {
 .brand-mark {
   display: grid;
   place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: var(--radius-sm);
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
   background: var(--forest);
   color: #FAF8F4;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
+  box-shadow: 0 2px 6px rgba(17, 34, 29, 0.14);
+}
+
+.brand-name {
+  letter-spacing: -0.02em;
+}
+
+.brand-name span {
+  color: var(--terracotta);
 }
 
 .nav-links {
@@ -804,6 +811,80 @@ body {
   font-weight: 700;
 }
 
+/* Program Mentor */
+.mentor {
+  padding: 3.5rem 0 0;
+}
+
+.mentor-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.mentor-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: var(--forest);
+  color: #FAF8F4;
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--sage-soft);
+}
+
+.mentor-info h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 2.15rem;
+  margin: 0.3rem 0 0.2rem;
+}
+
+.mentor-role {
+  font-weight: 600;
+  color: var(--terracotta);
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+}
+
+.mentor-bio {
+  color: var(--ink-muted);
+  margin: 0 0 1.15rem;
+  max-width: 68ch;
+}
+
+.mentor-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.15rem;
+}
+
+.mentor-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+}
+
+.mentor-contact a {
+  color: var(--forest);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mentor-contact a:hover {
+  text-decoration: underline;
+}
+
 /* Tracks */
 .tracks {
   background: var(--bg-alt);
@@ -1087,6 +1168,57 @@ body {
   font-size: 0.9rem;
 }
 
+.success-actions {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.upi-box {
+  background: var(--sage-soft);
+  border: 1px solid var(--sage);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+  margin-bottom: 1.15rem;
+}
+
+.upi-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.45rem;
+}
+
+.copy-upi-btn {
+  background: var(--forest);
+  color: #FAF8F4;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.6rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upi-line {
+  margin: 0 0 0.35rem;
+  font-size: 0.9rem;
+}
+
+.upi-number {
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--forest);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.4rem;
+}
+
+.upi-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .hero-grid,
@@ -1112,6 +1244,7 @@ body {
   }
 
   .pillars-grid,
+  .mentor-card,
   .tracks-grid,
   .footer-grid,
   .form-row {

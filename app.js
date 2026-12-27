@@ -1,3 +1,26 @@
+// ============================================================
+// INTEGRATION CONFIG (Replace placeholders with your live keys)
+// See SETUP_GUIDE.md for 2-minute setup instructions.
+// ============================================================
+const INTEGRATION_CONFIG = {
+  // Contact & UPI details
+  supportEmail: "krushna.0208@gmail.com",
+  whatsappNumber: "918767160795", // +91 87671 60795
+  upiNumber: "8767160795",
+
+  // 1. Google Sheets (Apps Script Web App URL)
+  googleSheetsUrl: "",
+
+  // 2. Web3Forms Email Notification (https://web3forms.com - link to krushna.0208@gmail.com)
+  web3formsKey: "",
+
+  // 3. Optional Razorpay / Payment Gateway Links
+  paymentLinks: {
+    "Core Track": "",
+    "Studio Track": ""
+  }
+};
+
 // 7-Day Curriculum Data
 const CURRICULUM_DAYS = {
   1: {
@@ -117,75 +140,6 @@ dayTabs.forEach((tab) => {
 
 renderDay(1);
 
-// Interactive PICO Studio
-const picoP = document.getElementById("picoP");
-const picoI = document.getElementById("picoI");
-const picoC = document.getElementById("picoC");
-const picoO = document.getElementById("picoO");
-const picoOutputText = document.getElementById("picoOutputText");
-const copyPicoBtn = document.getElementById("copyPicoBtn");
-
-const PICO_PRESETS = {
-  telemed: {
-    p: "rural primary care patients with type 2 diabetes",
-    i: "monthly nurse-led teleconsultation follow-ups",
-    c: "standard in-clinic quarterly visits",
-    o: "HbA1c reduction and appointment adherence at 6 months"
-  },
-  sleep: {
-    p: "second-year undergraduate medical students",
-    i: "late-night smartphone use exceeding 2 hours",
-    c: "screen-free wind-down routines before sleep",
-    o: "daytime sleepiness scores and exam performance"
-  },
-  anemia: {
-    p: "adolescent girls in semi-urban schools",
-    i: "weekly supervised iron-folic acid supplementation",
-    c: "standard nutrition counseling alone",
-    o: "serum hemoglobin levels after 12 weeks"
-  }
-};
-
-function updatePicoQuestion() {
-  const p = picoP.value.trim() || "[Population]";
-  const i = picoI.value.trim() || "[Intervention/Exposure]";
-  const c = picoC.value.trim();
-  const o = picoO.value.trim() || "[Outcome]";
-
-  const compPart = c ? ` compared to ${c}` : "";
-  picoOutputText.textContent = `“Among ${p}, does ${i}${compPart} improve or affect ${o}?”`;
-}
-
-[picoP, picoI, picoC, picoO].forEach((input) => {
-  input.addEventListener("input", updatePicoQuestion);
-});
-
-document.querySelectorAll(".chip-btn").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const preset = PICO_PRESETS[btn.dataset.preset];
-    if (!preset) return;
-    picoP.value = preset.p;
-    picoI.value = preset.i;
-    picoC.value = preset.c;
-    picoO.value = preset.o;
-    updatePicoQuestion();
-  });
-});
-
-copyPicoBtn.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText(picoOutputText.textContent);
-    copyPicoBtn.textContent = "Copied!";
-    setTimeout(() => {
-      copyPicoBtn.textContent = "Copy";
-    }, 1500);
-  } catch {
-    copyPicoBtn.textContent = "Selected";
-  }
-});
-
-updatePicoQuestion();
-
 // FAQ Accordion
 document.querySelectorAll(".faq-question").forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -224,6 +178,24 @@ const registerFormView = document.getElementById("registerFormView");
 const registerSuccessView = document.getElementById("registerSuccessView");
 const successSummary = document.getElementById("successSummary");
 const podTicket = document.getElementById("podTicket");
+const regSubmitBtn = document.getElementById("regSubmitBtn");
+const regStatusTag = document.getElementById("regStatusTag");
+const proceedPaymentBtn = document.getElementById("proceedPaymentBtn");
+const upiAmountText = document.getElementById("upiAmountText");
+const copyUpiBtn = document.getElementById("copyUpiBtn");
+const whatsappConfirmBtn = document.getElementById("whatsappConfirmBtn");
+
+copyUpiBtn.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(INTEGRATION_CONFIG.upiNumber);
+    copyUpiBtn.textContent = "Copied!";
+    setTimeout(() => {
+      copyUpiBtn.textContent = "Copy Number";
+    }, 1500);
+  } catch {
+    copyUpiBtn.textContent = INTEGRATION_CONFIG.upiNumber;
+  }
+});
 
 function openRegisterModal(trackName) {
   if (trackName) regTrack.value = trackName;
@@ -246,23 +218,108 @@ registerModal.addEventListener("click", (e) => {
   if (e.target === registerModal) closeRegisterModal();
 });
 
-registrationForm.addEventListener("submit", (e) => {
+async function submitToGoogleSheets(payload) {
+  if (!INTEGRATION_CONFIG.googleSheetsUrl) return { skipped: true };
+  // mode: "no-cors" allows Apps Script Web App posts from static sites without CORS preflight errors
+  await fetch(INTEGRATION_CONFIG.googleSheetsUrl, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify(payload)
+  });
+  return { ok: true };
+}
+
+async function submitToWeb3Forms(payload) {
+  if (!INTEGRATION_CONFIG.web3formsKey) return { skipped: true };
+  const res = await fetch("https://api.web3forms.com/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({
+      access_key: INTEGRATION_CONFIG.web3formsKey,
+      subject: `New researchsite Registration: ${payload.name} (${payload.track})`,
+      from_name: "researchsite Enrollment",
+      ...payload
+    })
+  });
+  return res.json();
+}
+
+registrationForm.addEventListener("submit", async (e) => {
   e.preventDefault();
   const name = document.getElementById("regName").value.trim();
+  const email = document.getElementById("regEmail").value.trim();
   const college = document.getElementById("regCollege").value.trim();
   const stage = document.getElementById("regStage").value;
   const interest = document.getElementById("regInterest").value.trim();
+  const phone = document.getElementById("regPhone").value.trim();
   const track = regTrack.value;
+  const fee = track === "Studio Track" ? "₹399 INR" : "₹249 INR";
   const podNumber = Math.floor(10 + Math.random() * 25);
 
-  successSummary.textContent = `Demo profile created for ${name} (${college}). Your ${track} seat and Research Pod preview are ready below.`;
+  const payload = {
+    timestamp: new Date().toISOString(),
+    name,
+    email,
+    phone,
+    college,
+    stage,
+    track,
+    fee,
+    interest,
+    podPreview: `Research Pod #${podNumber}`
+  };
+
+  regSubmitBtn.disabled = true;
+  regSubmitBtn.textContent = "Saving registration...";
+
+  // Save a local browser backup
+  try {
+    const existing = JSON.parse(localStorage.getItem("researchsite_submissions") || "[]");
+    existing.push(payload);
+    localStorage.setItem("researchsite_submissions", JSON.stringify(existing));
+  } catch {
+    // Ignore storage quota errors
+  }
+
+  const [sheetsResult, emailResult] = await Promise.allSettled([
+    submitToGoogleSheets(payload),
+    submitToWeb3Forms(payload)
+  ]);
+
+  const anyLiveBackend =
+    (sheetsResult.status === "fulfilled" && !sheetsResult.value.skipped) ||
+    (emailResult.status === "fulfilled" && !emailResult.value.skipped);
+
+  regStatusTag.textContent = anyLiveBackend ? "REGISTRATION SAVED" : "DEMO PREVIEW (ADD KEYS IN APP.JS)";
+  successSummary.textContent = `Thank you, ${name} (${college}). Your ${track} (${fee}) registration is recorded.`;
   podTicket.innerHTML = `
-    <strong>Assigned Pod:</strong> Research Pod #${podNumber} (${stage})<br/>
-    <strong>Track:</strong> ${track}<br/>
+    <strong>Assigned Pod Preview:</strong> Research Pod #${podNumber} (${stage})<br/>
+    <strong>Track:</strong> ${track} (${fee})<br/>
+    <strong>WhatsApp:</strong> ${phone}<br/>
     <strong>Focus Area:</strong> ${interest}<br/>
     <strong>Format:</strong> 7-Day Live Google Meet + 3-Month Recording Access
   `;
 
+  const payUrl = INTEGRATION_CONFIG.paymentLinks[track];
+  if (payUrl) {
+    proceedPaymentBtn.href = payUrl;
+    proceedPaymentBtn.textContent = `Proceed to Payment (${fee})`;
+    proceedPaymentBtn.hidden = false;
+  } else {
+    proceedPaymentBtn.hidden = true;
+  }
+
+  upiAmountText.textContent = fee;
+  const waMessage = encodeURIComponent(
+    `Hello researchsite Team, I just registered for PROTO-LAB 2027.\n` +
+    `Name: ${name}\nEmail: ${email}\nCollege: ${college}\nTrack: ${track} (${fee})\n` +
+    `I am attaching my UPI payment screenshot.`
+  );
+  whatsappConfirmBtn.href = `https://wa.me/${INTEGRATION_CONFIG.whatsappNumber}?text=${waMessage}`;
+
+  regSubmitBtn.disabled = false;
+  regSubmitBtn.textContent = "Submit & Continue to Payment";
   registerFormView.hidden = true;
   registerSuccessView.hidden = false;
 });

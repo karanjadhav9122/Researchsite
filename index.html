@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>researchsite — Undergraduate Research Development &amp; Protocol Lab</title>
   <meta name="description" content="researchsite is an independent educational initiative helping undergraduate and healthcare students turn clinical curiosity into structured research proposals in 7 days." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%231E4439'/%3E%3Ccircle cx='16' cy='16' r='6.5' fill='none' stroke='%23FAF8F4' stroke-width='2.2'/%3E%3Cpath d='M21 21l6 6' stroke='%23FAF8F4' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='25.5' cy='10.5' r='3' fill='%23D95D39'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -21,14 +22,21 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">rs</span>
-        <span class="brand-name">researchsite</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="10.5" cy="11" r="5.5" stroke="currentColor" stroke-width="2.1"/>
+            <path d="M14.8 15.3L19.5 20" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M8.5 11H12.5M10.5 9V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="18.5" cy="6.5" r="2.5" fill="#D95D39"/>
+          </svg>
+        </span>
+        <span class="brand-name">research<span>site</span></span>
       </a>
 
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#curriculum">Curriculum</a>
-        <a href="#pico-lab">PICO Studio</a>
         <a href="#pods">Research Pods</a>
+        <a href="#mentor">Mentor</a>
         <a href="#tracks">Tracks</a>
         <a href="#faq">FAQ</a>
       </nav>
@@ -44,8 +52,8 @@
     <!-- Mobile Nav Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <a href="#curriculum">Curriculum</a>
-      <a href="#pico-lab">PICO Studio</a>
       <a href="#pods">Research Pods</a>
+      <a href="#mentor">Mentor</a>
       <a href="#tracks">Tracks</a>
       <a href="#faq">FAQ</a>
       <button class="btn btn-primary" data-open-register="Core Track">Join Cohort</button>
@@ -72,8 +80,8 @@
             <button class="btn btn-primary btn-lg" data-open-register="Core Track">
               Reserve Your Seat
             </button>
-            <a href="#pico-lab" class="btn btn-outline btn-lg">
-              Try PICO Studio
+            <a href="#curriculum" class="btn btn-outline btn-lg">
+              View 7-Day Curriculum
             </a>
           </div>
 
@@ -119,6 +127,35 @@
             </div>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <!-- Program Mentor -->
+    <section class="mentor section-pad" id="mentor">
+      <div class="container">
+        <div class="mentor-card">
+          <div class="mentor-avatar" aria-hidden="true">RJ</div>
+          <div class="mentor-info">
+            <span class="mono-tag">PROGRAM MENTOR &amp; COHORT LEAD</span>
+            <h2>Dr. Ramkrushna Jadhav</h2>
+            <p class="mentor-role">Lead Mentor &amp; Program Manager · researchsite</p>
+            <p class="mentor-bio">
+              Guides undergraduate and healthcare students through structured research question formulation, PubMed literature synthesis, protocol drafting, and Research Pod coordination—ensuring every participant moves from an initial clinical curiosity to a review-ready proposal.
+            </p>
+            <div class="mentor-highlights">
+              <span class="meta-pill">PICO &amp; Study Design</span>
+              <span class="meta-pill">Literature Matrix Review</span>
+              <span class="meta-pill">Research Pod Operations</span>
+            </div>
+            <div class="mentor-contact">
+              <a href="https://www.linkedin.com/in/dr-ramkrushna" target="_blank" rel="noopener noreferrer">LinkedIn Profile &rarr;</a>
+              <span>&middot;</span>
+              <a href="mailto:krushna.0208@gmail.com">krushna.0208@gmail.com</a>
+              <span>&middot;</span>
+              <a href="https://wa.me/918767160795" target="_blank" rel="noopener noreferrer">WhatsApp: +91 87671 60795</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -204,61 +241,6 @@
       </div>
     </section>
 
-    <!-- Interactive PICO Studio (Unique Value-Add) -->
-    <section class="pico-lab section-pad" id="pico-lab">
-      <div class="container">
-        <div class="pico-wrapper">
-          <div class="pico-info">
-            <span class="mono-tag">03 / INTERACTIVE SANDBOX</span>
-            <h2>PICO Research Question Studio</h2>
-            <p>
-              Test how <strong>researchsite</strong> structures clinical curiosity. Fill in the four PICO blocks below (or load an example) to generate a formatted research question and check its FINER readiness.
-            </p>
-            <div class="pico-presets">
-              <span class="preset-label">Try an example:</span>
-              <button type="button" class="chip-btn" data-preset="telemed">Telemedicine</button>
-              <button type="button" class="chip-btn" data-preset="sleep">Medical Student Sleep</button>
-              <button type="button" class="chip-btn" data-preset="anemia">Iron Supplementation</button>
-            </div>
-
-            <div class="pico-output-box" aria-live="polite">
-              <div class="output-header">
-                <span class="mono-tag">GENERATED QUESTION</span>
-                <button type="button" class="copy-btn" id="copyPicoBtn">Copy</button>
-              </div>
-              <p id="picoOutputText" class="pico-result"></p>
-              <div class="finer-checks" id="finerChecks">
-                <span class="finer-badge">F · Feasible</span>
-                <span class="finer-badge">I · Interesting</span>
-                <span class="finer-badge">N · Novel</span>
-                <span class="finer-badge">E · Ethical</span>
-                <span class="finer-badge">R · Relevant</span>
-              </div>
-            </div>
-          </div>
-
-          <form class="pico-form" id="picoForm">
-            <div class="form-group">
-              <label for="picoP"><strong>P</strong> — Population / Patient Group</label>
-              <input type="text" id="picoP" placeholder="e.g., undergraduate medical students in India" value="undergraduate medical students in India" />
-            </div>
-            <div class="form-group">
-              <label for="picoI"><strong>I</strong> — Intervention / Exposure</label>
-              <input type="text" id="picoI" placeholder="e.g., a 7-day structured protocol sprint" value="a 7-day structured protocol sprint" />
-            </div>
-            <div class="form-group">
-              <label for="picoC"><strong>C</strong> — Comparison (Optional)</label>
-              <input type="text" id="picoC" placeholder="e.g., unstructured self-directed reading" value="unstructured self-directed reading" />
-            </div>
-            <div class="form-group">
-              <label for="picoO"><strong>O</strong> — Primary Outcome</label>
-              <input type="text" id="picoO" placeholder="e.g., protocol completion and methodology confidence" value="protocol completion and methodology confidence" />
-            </div>
-          </form>
-        </div>
-      </div>
-    </section>
-
     <!-- Research Pods Section -->
     <section class="pods section-pad" id="pods">
       <div class="container pods-grid">
@@ -303,7 +285,7 @@
         </div>
 
         <div class="pods-copy">
-          <span class="mono-tag">04 / COLLABORATIVE LEARNING</span>
+          <span class="mono-tag">03 / COLLABORATIVE LEARNING</span>
           <h2>Learn together in small Research Pods, own your own protocol.</h2>
           <p>
             Research feels isolating when your campus lacks an active mentorship culture. On <strong>researchsite</strong>, every participant is placed into a 3–5 member <strong>Research Pod</strong> matched by academic stage and track.
@@ -322,7 +304,7 @@
     <section class="tracks section-pad" id="tracks">
       <div class="container">
         <div class="section-head center">
-          <span class="mono-tag">05 / REGISTRATION TRACKS</span>
+          <span class="mono-tag">04 / REGISTRATION TRACKS</span>
           <h2>Accessible, transparent cohort pricing.</h2>
           <p>Choose the track that matches your current research goals. Please note: tracks cannot be changed or upgraded after registration.</p>
         </div>
@@ -380,7 +362,7 @@
     <section class="faq section-pad" id="faq">
       <div class="container faq-container">
         <div class="section-head">
-          <span class="mono-tag">06 / FAQ &amp; POLICIES</span>
+          <span class="mono-tag">05 / FAQ &amp; POLICIES</span>
           <h2>Common Questions</h2>
         </div>
 
@@ -434,8 +416,15 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="#top" class="brand">
-          <span class="brand-mark" aria-hidden="true">rs</span>
-          <span class="brand-name">researchsite</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="10.5" cy="11" r="5.5" stroke="currentColor" stroke-width="2.1"/>
+              <path d="M14.8 15.3L19.5 20" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+              <path d="M8.5 11H12.5M10.5 9V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="18.5" cy="6.5" r="2.5" fill="#FAF8F4"/>
+            </svg>
+          </span>
+          <span class="brand-name">research<span>site</span></span>
         </a>
         <p class="footer-disclaimer">
           researchsite is an independent educational platform for scientific and clinical research literacy. It does not offer medical advice, clinical treatment, accredited degrees, or guaranteed academic publishing.
@@ -445,15 +434,16 @@
       <div class="footer-col">
         <h4>Program</h4>
         <a href="#curriculum">7-Day Schedule</a>
-        <a href="#pico-lab">PICO Studio</a>
         <a href="#pods">Research Pods</a>
+        <a href="#mentor">Program Mentor</a>
         <a href="#tracks">Tracks &amp; Pricing</a>
       </div>
 
       <div class="footer-col">
         <h4>Support Desk</h4>
         <p>Mon–Sat · 10:00 AM – 6:00 PM IST</p>
-        <a href="mailto:hello@researchsite.org">hello@researchsite.org</a>
+        <a href="mailto:krushna.0208@gmail.com">krushna.0208@gmail.com</a>
+        <a href="https://wa.me/918767160795" target="_blank" rel="noopener noreferrer">WhatsApp: +91 87671 60795</a>
         <p class="footer-loc">Mumbai, Maharashtra, India</p>
       </div>
     </div>
@@ -504,21 +494,40 @@
               </select>
             </div>
           </div>
-          <div class="form-group">
-            <label for="regInterest">Primary Research Interest</label>
-            <input type="text" id="regInterest" required placeholder="e.g., Public Health, Pharmacology, AI in Diagnostics" />
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regInterest">Primary Research Interest</label>
+              <input type="text" id="regInterest" required placeholder="e.g., Public Health, Pharmacology" />
+            </div>
+            <div class="form-group">
+              <label for="regPhone">WhatsApp Number</label>
+              <input type="tel" id="regPhone" required placeholder="e.g., +91 98765 43210" />
+            </div>
           </div>
           <p class="policy-note">Note: Track selections are final once confirmed.</p>
-          <button type="submit" class="btn btn-primary btn-full">Complete Demo Registration</button>
+          <button type="submit" class="btn btn-primary btn-full" id="regSubmitBtn">Submit &amp; Continue to Payment</button>
         </form>
       </div>
 
       <div id="registerSuccessView" hidden>
-        <span class="mono-tag success-tag">SEAT PRE-RESERVED</span>
+        <span class="mono-tag success-tag" id="regStatusTag">REGISTRATION SAVED</span>
         <h3>Welcome to researchsite!</h3>
         <p id="successSummary"></p>
         <div class="pod-ticket" id="podTicket"></div>
-        <button class="btn btn-outline btn-full" id="doneModalBtn">Done</button>
+        <div class="upi-box" id="upiBox">
+          <div class="upi-header">
+            <span class="mono-tag">UPI PAYMENT</span>
+            <button type="button" class="copy-upi-btn" id="copyUpiBtn">Copy Number</button>
+          </div>
+          <p class="upi-line">Pay <strong id="upiAmountText">₹249</strong> via GPay / PhonePe / Paytm to UPI Mobile Number:</p>
+          <div class="upi-number">8767160795</div>
+          <p class="upi-note">After paying, send your payment screenshot on WhatsApp (+91 87671 60795) to confirm your Research Pod seat.</p>
+        </div>
+        <div class="success-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="whatsappConfirmBtn">Send Payment Screenshot on WhatsApp</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full" id="proceedPaymentBtn" hidden>Proceed to Payment Link</a>
+          <button class="btn btn-outline btn-full" id="doneModalBtn">Done</button>
+        </div>
       </div>
     </div>
   </div>
